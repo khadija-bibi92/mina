@@ -2,102 +2,77 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <main className="bg-purple-50 text-gray-800">
+      {/* Navbar */}
+      <header className="bg-white shadow-md sticky top-0 z-50">
+        <nav className="container mx-auto flex justify-between items-center p-4">
+          <h1 className="text-2xl font-bold italic text-purple-600">💄 Beauty Parlor</h1>
+          <ul className="flex gap-6 text-lg italic">
+            <li><a href="#home" className="hover:text-purple-600">Home</a></li>
+            <li><a href="#services" className="hover:text-purple-600">Services</a></li>
+            <li><a href="#about" className="hover:text-purple-600">About</a></li>
+            <li><a href="#contact" className="hover:text-purple-600">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
+      {/* Hero Section */}
+      <section id="home" className="relative h-[80vh] flex items-center justify-center text-center bg-gradient-to-r from-purple-200 to-purple-100">
+        <div>
+          <h2 className="text-5xl font-extrabold italic text-purple-700 mb-4">Glow Like Never Before</h2>
+          <p className="text-lg italic mb-6 text-gray-700">Experience luxury facials, modern hair styling, and bridal makeup.</p>
+          <a href="#services" className="bg-purple-600 text-white px-6 py-3 rounded-full shadow-md hover:bg-purple-700 transition italic">
+            Explore Services
           </a>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+      </section>
+
+      {/* Services Section */}
+      <section id="services" className="container mx-auto py-20 text-center">
+        <h2 className="text-3xl font-bold italic text-purple-600 mb-12">Our Services</h2>
+        <div className="grid md:grid-cols-3 gap-8">
+          {/* Service 1 */}
+          <div className="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <Image src="/img.jpg" alt="Facial" width={300} height={200} className="rounded-xl mx-auto" />
+            <h3 className="text-xl font-semibold italic text-purple-600 mt-4">Facials</h3>
+            <p className="text-gray-600 italic mt-2">Rejuvenating facials that bring out your natural glow.</p>
+          </div>
+          {/* Service 2 */}
+          <div className="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <Image src="/gg.jpg" alt="Makeup" width={300} height={200} className="rounded-xl mx-auto" />
+            <h3 className="text-xl font-semibold italic text-purple-600 mt-4">Makeup</h3>
+            <p className="text-gray-600 italic mt-2">Professional makeup services for weddings and special occasions.</p>
+          </div>
+          {/* Service 3 */}
+          <div className="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <Image src="/bc.jpg" alt="Hair Styling" width={300} height={200} className="rounded-xl mx-auto" />
+            <h3 className="text-xl font-semibold italic text-purple-600 mt-4">Hair Styling</h3>
+            <p className="text-gray-600 italic mt-2">Trendy cuts, blow-dry, and coloring services by experts.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section id="about" className="container mx-auto py-20 text-center">
+        <h2 className="text-3xl font-bold italic text-purple-600 mb-6">About Us</h2>
+        <p className="text-lg italic max-w-2xl mx-auto">
+          At Beauty Parlor, we combine luxury with expertise. Our trained staff
+          offers world-class beauty treatments to make you look stunning and feel confident.
+        </p>
+      </section>
+
+      {/* Contact Section */}
+      <section id="contact" className="container mx-auto py-20 text-center">
+        <h2 className="text-3xl font-bold italic text-purple-600 mb-6">Contact Us</h2>
+        <p className="text-lg italic">📍 Address: Main Market, Lahore</p>
+        <p className="text-lg italic">📞 Phone: 0300-1234567</p>
+        <p className="text-lg italic">✉️ Email: parlor@example.com</p>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-gray-200 py-6 text-center">
+        <p className="text-gray-700 italic">© 2025 Beauty Parlor. All rights reserved.</p>
       </footer>
-    </div>
+    </main>
   );
 }
